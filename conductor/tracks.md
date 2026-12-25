@@ -17,4 +17,9 @@ This file tracks all major tracks for the project. Each track has its own detail
 - [x] **Track: Bump Nushell dependencies to v0.117.0**
 *Link: [./tracks/bump_nushell_01170_20261109/](./tracks/bump_nushell_01170_20261109/)*
 
+---
+
+- [ ] **Track: Bump Nushell dependencies to v0.118.0**
+*Link: [./tracks/bump_nushell_01180_20261225/](./tracks/bump_nushell_01180_20261225/)*
+
 
